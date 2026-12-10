@@ -181,8 +181,8 @@ tickerProto =
 package ticker.v1;
 
 service Ticker {
-  rpc Trade(stream Trade) returns (stream Fill);
-  rpc Watch(Subscribe) returns (stream Quote);
+  rpc Trade(stream ticker.v1.Trade) returns (stream ticker.v1.Fill);
+  rpc Watch(ticker.v1.Subscribe) returns (stream ticker.v1.Quote);
 }
 
 message Trade {
@@ -217,10 +217,10 @@ lobbyProto =
 package typed.v1;
 
 service Lobby {
-  rpc GetTable(TableRequest) returns (Table);
-  rpc Play(stream Move) returns (stream Move);
-  rpc Seat(stream Player) returns (Seated);
-  rpc WatchTables(TableRequest) returns (stream Table);
+  rpc GetTable(typed.v1.TableRequest) returns (typed.v1.Table);
+  rpc Play(stream typed.v1.Move) returns (stream typed.v1.Move);
+  rpc Seat(stream typed.v1.Player) returns (typed.v1.Seated);
+  rpc WatchTables(typed.v1.TableRequest) returns (stream typed.v1.Table);
 }
 
 message TableRequest {

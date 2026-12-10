@@ -1,6 +1,6 @@
 package:
   name: yoga-protobuf-typed-test
-  description: The specs of the types protoc-gen-purescript generates for yoga-connect, which need googoo, run on Go
+  description: The specs of the types protoc-gen-purescript generates for yoga-connect, as a program, so that they run with Bun and with Go
   dependencies:
     - aff
     - effect

@@ -322,9 +322,11 @@ googoo run --go -p yoga-protobuf-test --main Test.Main
 ```
 
 The types for yoga-connect have specs of their own, which print the `.proto` back and check that
-the types write the same bytes as the codecs. yoga-connect needs googoo, so they run on Go:
+the types write the same bytes as the codecs. They run on both backends too:
 
 ```
+spago build -p yoga-protobuf-typed-test
+bun -e "import('./output-es/Test.Typed.Main/index.js').then(spec => spec.main())"
 googoo run --go -p yoga-protobuf-typed-test --main Test.Typed.Main
 ```
 

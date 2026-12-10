@@ -854,7 +854,7 @@
       },
       "yoga-connect": {
         "git": "https://github.com/rowtype-yoga/purescript-yoga-connect.git",
-        "ref": "v0.3.0",
+        "ref": "v0.4.0",
         "subdir": "packages/yoga-connect"
       }
     }
@@ -1685,7 +1685,7 @@
     "yoga-connect": {
       "type": "git",
       "url": "https://github.com/rowtype-yoga/purescript-yoga-connect.git",
-      "rev": "098ab498b3d32cd8ff19c1fcf1292bad04856cb3",
+      "rev": "6f04e26e9d40bac1b037b5c337c548c8adc6cc7d",
       "subdir": "packages/yoga-connect",
       "dependencies": [
         "arrays",
@@ -1694,6 +1694,7 @@
         "functions",
         "int64",
         "maybe",
+        "ordered-collections",
         "partial",
         "prelude",
         "record",
